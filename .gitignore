@@ -39,3 +39,6 @@ desktop.ini
 # Archivos de registro y temporales
 *.log
 *.tmp
+
+# Dataset autorizado para el proyecto académico
+!transacciones_bancarias.csv
