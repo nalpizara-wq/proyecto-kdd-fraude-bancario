@@ -1,0 +1,41 @@
+# Dataset original y archivos de datos
+transacciones_bancarias.csv
+*.csv
+*.xlsx
+*.xls
+*.parquet
+data/
+datos/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Archivos temporales de Jupyter
+.ipynb_checkpoints/
+
+# Configuraciones privadas
+.env
+.env.*
+*.pem
+*.key
+
+# Archivos temporales del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos comprimidos de respaldo
+*.zip
+*.rar
+*.7z
+
+# Archivos de registro y temporales
+*.log
+*.tmp
